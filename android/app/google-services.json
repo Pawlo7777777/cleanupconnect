@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "155754618174",
+    "project_id": "cleanupconnect-b014e",
+    "storage_bucket": "cleanupconnect-b014e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:155754618174:android:360915d3d58e62fb9c206f",
+        "android_client_info": {
+          "package_name": "com.example.cleanupconnect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9vfhzAiqp3N5pwLicEkhvjBZKlhKQKrA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
